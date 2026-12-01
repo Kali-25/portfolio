@@ -1,0 +1,21 @@
+# Files `wrangler deploy` must not upload as public assets (gitignore syntax).
+# The site serves only: index.html, styles.css, script.js, profile.jpg, Kali_Saikiran_Devops.pdf.
+
+# Tooling and local state
+.git
+.wrangler
+node_modules
+wrangler.jsonc
+
+# Scratch and build output
+tmp/
+outputs/
+build-resume/
+
+# Resume sources and drafts: only the linked resume PDF is public
+*.tex
+*.aux
+*.log
+*.out
+*.pdf
+!Kali_Saikiran_Devops.pdf
