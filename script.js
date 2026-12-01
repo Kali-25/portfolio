@@ -505,11 +505,11 @@ function scrambleText(el, duration = 700) {
 /* ---------- rotating role ---------- */
 const ROLES = [
   'DevOps Engineer',
-  'Platform / SRE Engineer',
-  'Kubernetes Operator',
-  'GitOps Practitioner',
-  'Cloud Cost Optimizer',
-  'On-call Firefighter',
+  'Cloud Platform Engineering',
+  'AWS · Kubernetes',
+  'Infrastructure Automation',
+  'CI/CD & GitOps',
+  'Production Operations',
 ];
 
 function initRole() {
@@ -732,7 +732,7 @@ function initContactForm() {
     const message = form.message.value.trim();
     const body = encodeURIComponent(`${message}\n\n— ${name} (${email})`);
     const subject = encodeURIComponent(`[saikiran.cloud] message from ${name}`);
-    location.href = `mailto:saikiran2k25@gmail.com?subject=${subject}&body=${body}`;
+    location.href = `mailto:saikiran2kk@gmail.com?subject=${subject}&body=${body}`;
     if (note) note.textContent = '✓ opening your mail client…';
     form.reset();
   });
